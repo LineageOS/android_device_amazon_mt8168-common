@@ -87,7 +87,8 @@ PRODUCT_PACKAGES += \
     FrameworksResOverlayCommon \
     LineageSettingsOverlayCommon \
     MssiWifiCountryOverlay \
-    NcmTetheringOverlay
+    NcmTetheringOverlay \
+    SystemUIOverlayCommon
 
 $(call inherit-product, hardware/mediatek/overlay/mssi.mk)
 
