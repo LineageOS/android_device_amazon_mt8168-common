@@ -102,7 +102,6 @@ vendor/lib64/libion_mtk.so
 vendor/lib64/libion_ulit.so
 
 # Media
-vendor/etc/init/android.hardware.media.omx@1.0-mtk-service.rc
 vendor/etc/seccomp_policy/mediacodec.policy
 vendor/lib/libbwc.so
 vendor/lib/libstagefrighthw.so
